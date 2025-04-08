@@ -53,6 +53,8 @@ new operators to join our family. If you or anyone you know is interested, pleas
 
 ![image](https://github.com/user-attachments/assets/436ebfeb-794b-430b-a678-3916e9ca8f0b)
 
+文件生成成功后，中文百科的[本地化页面](https://citizenwiki.cn/Localization)所指向的下载通道会自动更新最新文件。
+
 5. **（可选）手动获取文件**
 在 action 成功运行后，会生成 `ini-files` 压缩文件。根据使用需求来发布不同版本的汉化文件即可。
 
